@@ -111,7 +111,7 @@ resource "aws_ecs_service" "consultations" {
   platform_version    = "LATEST"
   task_definition     = aws_ecs_task_definition.consultations_td.arn
   scheduling_strategy = "REPLICA"
-  desired_count       = 2
+  desired_count       = 1
   deployment_controller {
     type = "ECS"
   }
